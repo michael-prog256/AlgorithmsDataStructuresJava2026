@@ -1,4 +1,7 @@
 package org.example.model;
 
-public class GuessResult {
+public enum GuessResult {
+    HIGHER,
+    LOWER,
+    CORRECT
 }
