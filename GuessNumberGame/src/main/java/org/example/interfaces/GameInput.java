@@ -1,4 +1,6 @@
 package org.example.interfaces;
 
-public class GameInput {
+public interface GameInput {
+
+    int readInt();
 }

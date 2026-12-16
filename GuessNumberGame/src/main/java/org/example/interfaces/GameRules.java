@@ -1,4 +1,11 @@
 package org.example.interfaces;
 
-public class GameRules {
+import org.example.model.GameState;
+import org.example.model.GuessResult;
+
+public interface GameRules {
+
+    boolean isValidGuess(int guess, int min, int max);
+
+    GuessResult evaluateGuess(GameState state, int guess);
 }
